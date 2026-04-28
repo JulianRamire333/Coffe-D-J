@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Shop</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <h1 class="logo">Coffee D&J</h1>
+
+  <nav class="nav">
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Postres</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="#">Acerca de nosotros</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h2>Momentos dulces <br> Empiezan Aquí.</h2>
+    <p>Descubre sabores únicos en cada taza y cada bocado.</p>
+
+    <!-- CAMBIO IMPORTANTE -->
+    <a href="productos.html" class="btn-primary" id="explore-btn">Explorar</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="coffee">
+  </div>
+</section>
+
+
+<!-- CARRUSEL -->
+<section class="carousel">
+
+  <div class="carousel-container">
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" class="active">
+    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c">
+    <img src="https://images.unsplash.com/photo-1542826438-1d8b47b9c9a8">
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-content">
+    <h3>Coffee D&J</h3>
+    <p>Creando momentos dulces en cada taza </p>
+    <p class="copy">© 2026 Coffee D&J - Todos los derechos reservados</p>
+  </div>
+
+</footer>
+
+</body>
+
+<script>
+let index = 0;
+const images = document.querySelectorAll(".carousel-container img");
+
+setInterval(() => {
+  images[index].classList.remove("active");
+
+  index = (index + 1) % images.length;
+
+  images[index].classList.add("active");
+}, 3000);
+</script>
+
+
+
+
+
+
+<script>
+const btn = document.getElementById("explore-btn");
+
+btn.addEventListener("click", function(e) {
+  e.preventDefault();
+
+  const circle = document.createElement("span");
+  const rect = btn.getBoundingClientRect();
+
+  circle.style.left = (e.clientX - rect.left) + "px";
+  circle.style.top = (e.clientY - rect.top) + "px";
+
+  btn.appendChild(circle);
+
+  setTimeout(() => {
+    window.location.href = "productos.html";
+  }, 400);
+});
+</script>
+
+
+</html>

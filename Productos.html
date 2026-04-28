@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Productos - Coffee D&J</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <h1 class="logo">Coffee D&J</h1>
+
+  <nav class="nav">
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Postres</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="#">Acerca de nosotros</a>
+  </nav>
+
+  <div class="icons">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<!-- PRODUCTOS -->
+<section class="products" id="products">
+
+  <div class="card" data-name="Aatis" data-price="8">
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+    <h3>Aatis</h3>
+    <p>$8</p>
+    <button class="add-cart">Agregar</button>
+  </div>
+
+  <div class="card" data-name="Lermi" data-price="10">
+    <img src="https://images.unsplash.com/photo-1606312619344-59d2f24f3d93">
+    <h3>Lermi</h3>
+    <p>$10</p>
+    <button class="add-cart">Agregar</button>
+  </div>
+
+  <div class="card" data-name="Capuccino" data-price="7">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+    <h3>Capuccino</h3>
+    <p>$7</p>
+    <button class="add-cart">Agregar</button>
+  </div>
+
+  <!-- agrega los demás productos aquí -->
+
+</section>
+
+<!-- CARRITO -->
+<div class="cart">
+  <h2>Carrito</h2>
+  <ul id="cart-items"></ul>
+  <p>Total: $<span id="total">0</span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

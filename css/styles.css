@@ -1,0 +1,469 @@
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BASE
+========================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8efe6;
+  color: #3e2723;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #e97055;
+}
+
+.icons {
+  font-weight: bold;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #e97055;
+  padding: 60px;
+  border-radius: 0 0 40px 40px;
+}
+
+.hero-text h2 {
+  font-size: 48px;
+  color: rgb(126, 27, 5);
+}
+
+.hero-text p {
+  color: #f1e4d7;
+  margin-top: 10px;
+}
+
+.hero-img img {
+  width: 320px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================
+   BOTONES
+========================= */
+button {
+  margin-top: 15px;
+  background: #f84119;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #d93715;
+  transform: scale(1.05);
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 50px;
+  justify-items: center;
+}
+
+.card {
+  background: #ead8c8;
+  padding: 20px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 240px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* =========================
+   CARRITO
+========================= */
+.cart {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.cart h2 {
+  margin-bottom: 10px;
+}
+
+.cart ul {
+  margin-bottom: 10px;
+}
+
+.cart li {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img img {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .products {
+    grid-template-columns: 1fr;
+    padding: 30px;
+  }
+}
+
+
+
+/* =========================
+   CONTACTO PAGINA
+========================= */
+.contact-page {
+  padding: 80px;
+  text-align: center;
+}
+
+.contact-page h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.contact-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-card p {
+  margin: 10px 0;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  margin-top: 20px;
+  background: #25D366;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+  background: #1ebe5d;
+  transform: scale(1.05);
+}
+
+
+
+/* =========================
+   CAMBIOS APARTADO DE CONTACTO
+========================= */
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.role {
+  color: #e97055;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.contact-info {
+  margin-top: 15px;
+}
+
+.social-buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.whatsapp {
+  background: #25D366;
+}
+
+.instagram {
+  background: #E1306C;
+}
+
+.linkedin {
+  background: #0077B5;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+
+/* =========================
+   LAYOUT GENERAL
+========================= */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+footer {
+  margin-top: auto;
+}
+
+/* =========================
+   FOOTER MEJORADO
+========================= */
+.footer {
+  background: #3e2723;
+  color: #fff;
+  padding: 10px 10px;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.footer-links a {
+  color: #f1e4d7;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+
+
+
+
+/* =========================
+   CARRUSEL FADE REAL
+========================= */
+.carousel-container {
+  position: relative;
+  width: 80%;
+  max-width: 600px;
+  height: 350px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #f8efe6;
+}
+
+/* TODAS las imágenes apiladas */
+.carousel-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+/* SOLO la activa se ve */
+.carousel-container img.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* Imagen visible */
+.carousel-container img.active {
+  opacity: 1;
+}
+
+
+
+/* FONDO GENERAL DEL BLOQUE */
+.carousel {
+  background: #f3e5d8; /* tono café claro */
+  padding: 60px 0;
+}
+
+
+
+.carousel-container {
+  position: relative;
+  width: 80%;
+  max-width: 600px;
+  height: 350px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 20px;
+
+  background: #ffffff; /* 🔥 fondo interno */
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+
+
+
+
+.carousel-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  background: #fff; /* 🔥 relleno limpio */
+  
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.carousel-container img.active {
+  opacity: 1;
+}
+
+
+
+
+
+.carousel {
+  background: linear-gradient(to bottom, #f8efe6, #e9d5c3);
+}
+
+
+
+
+
+
+/* =========================
+   BOTÓN PRO
+========================= */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  margin-top: 15px;
+  background: #f84119;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover */
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Click */
+.btn-primary:active {
+  transform: scale(0.95);
+}
+
+/* Ripple effect */
+.btn-primary span {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+  background: rgba(255,255,255,0.6);
+}
+
+@keyframes ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
